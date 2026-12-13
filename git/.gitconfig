@@ -1,0 +1,5 @@
+[user]
+	email = smithtom6304@gmail.com
+	name = Tom Smith
+[core]
+	excludesfile = /Users/tom/.gitignore
