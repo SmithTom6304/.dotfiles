@@ -13,5 +13,9 @@ vim.api.nvim_create_autocmd('LspAttach', {
         map('gr', vim.lsp.buf.references, 'References')
         map('<leader>rn', vim.lsp.buf.rename, 'Rename')
         map('<leader>ca', vim.lsp.buf.code_action, 'Code action')
+
+        vim.keymap.set('n', '<leader>e', function()
+            vim.diagnostic.open_float({ scope = 'line' })
+        end, { desc = 'Show line diagnostics' })    
     end,
 })
