@@ -82,4 +82,7 @@ colorscheme gruvbox
 set background=dark
 
 " keybinds
-nnoremap <C-p> :Telescope find_files<Cr>
+nnoremap <leader>ff :Telescope find_files<Cr>
+nnoremap <leader>fb :Telescope buffers<Cr>
+nnoremap <leader>fg :Telescope live_grep<Cr>
+
